@@ -42,7 +42,7 @@ I'm a **UX Engineer** who designs and builds complete digital products, not just
 
 I believe in giving back. Here are free things I've built and shared:
 
-- **🎬 [Captionwave](https://captionwave.uqens.com/)** is a free AI caption generator for Reels, TikTok & Shorts. Word-by-word animated captions, private by design (your video never leaves your device), no sign-up.
+- **🎬 [Captionwave](https://captionwave.uqens.com/)** is a free AI caption generator for Reels, TikTok & Shorts. Word-by-word animated captions, private by design (your video never leaves your device), no sign-up. Now open source: [view the code on GitHub](https://github.com/abdulrehmanux-dev/captionwave).
 
 > More free tools and open-source assets are on the way. Follow this profile to catch them. ⭐
 
@@ -73,7 +73,7 @@ Have a project in mind, need a website or SaaS built, or just want to say hi? I'
 
 **📧 [abdulrehmanux@gmail.com](mailto:abdulrehmanux@gmail.com)**
 
-**💼 [LinkedIn](https://www.linkedin.com/in/abdulrahmanux/)** · **📸 [Instagram](https://www.instagram.com/abdulrehmanux/)** · **👍 [Facebook](https://www.facebook.com/zmg.jack)**
+**💼 [LinkedIn](https://www.linkedin.com/in/abdulrahmanux/)** · **📸 [Instagram](https://www.instagram.com/abdulrehmanux/)** · **👍 [Facebook](https://www.facebook.com/zmg.jack)** · **💻 [GitHub](https://github.com/abdulrehmanux-dev)**
 
 *Building useful things, one product at a time.* ✨
 
