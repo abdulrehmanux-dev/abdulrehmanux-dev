@@ -1,12 +1,13 @@
 <div align="center">
 
-# Hi, I'm TheBoy 👋
+# Hi, I'm Abdul-Rehman Al-Faris 👋
 
 ### UX Engineer · End-to-End Web & SaaS Builder
 
 *I turn ideas into polished, shipped products — from the first pixel to production.*
 
 <a href="mailto:theboydesignworld@gmail.com"><img src="https://img.shields.io/badge/Email-theboydesignworld%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/abdulrahmanux/"><img src="https://img.shields.io/badge/LinkedIn-abdulrahmanux-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://captionwave.uqens.com/"><img src="https://img.shields.io/badge/Live_Project-Captionwave-2B6BFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Captionwave" /></a>
 
 </div>
@@ -68,7 +69,7 @@ Have a project in mind, need a website or SaaS built, or just want to say hi? I'
 
 <div align="center">
 
-**📧 [theboydesignworld@gmail.com](mailto:theboydesignworld@gmail.com)**
+**📧 [theboydesignworld@gmail.com](mailto:theboydesignworld@gmail.com)** · **💼 [linkedin.com/in/abdulrahmanux](https://www.linkedin.com/in/abdulrahmanux/)**
 
 *Building useful things, one product at a time.* ✨
 
