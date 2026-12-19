@@ -4,10 +4,12 @@
 
 ### UX Engineer · End-to-End Web & SaaS Builder
 
-*I turn ideas into polished, shipped products — from the first pixel to production.*
+*I turn ideas into polished, shipped products, from the first pixel to production.*
 
-<a href="mailto:theboydesignworld@gmail.com"><img src="https://img.shields.io/badge/Email-theboydesignworld%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="mailto:abdulrehmanux@gmail.com"><img src="https://img.shields.io/badge/Email-abdulrehmanux%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/abdulrahmanux/"><img src="https://img.shields.io/badge/LinkedIn-abdulrahmanux-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/abdulrehmanux/"><img src="https://img.shields.io/badge/Instagram-abdulrehmanux-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://www.facebook.com/zmg.jack"><img src="https://img.shields.io/badge/Facebook-zmg.jack-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 <a href="https://captionwave.uqens.com/"><img src="https://img.shields.io/badge/Live_Project-Captionwave-2B6BFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Captionwave" /></a>
 
 </div>
@@ -16,12 +18,12 @@
 
 ## 🧑‍💻 About Me
 
-I'm a **UX Engineer** who designs and builds complete digital products — not just the screens. I take ideas from concept to launch: UX, UI, front-end, back-end, and deployment.
+I'm a **UX Engineer** who designs and builds complete digital products, not just the screens. I take ideas from concept to launch: UX, UI, front-end, back-end, and deployment.
 
 - 🎯 I build **end-to-end websites and SaaS products** for clients and for my own ventures.
-- 🎨 I care about **real UX** — clarity, speed, accessibility, and details that feel right.
+- 🎨 I care about **real UX**: clarity, speed, accessibility, and details that feel right.
 - 🚀 I ship **working products**, not just mockups.
-- 🎁 I share **free tools and valuable assets** here on GitHub — because good tools should be accessible to everyone.
+- 🎁 I share **free tools and valuable assets** here on GitHub, because good tools should be accessible to everyone.
 
 ---
 
@@ -30,7 +32,7 @@ I'm a **UX Engineer** who designs and builds complete digital products — not j
 | | |
 |---|---|
 | **UX Engineering** | Turning ideas into intuitive, production-ready interfaces |
-| **End-to-End Websites** | Design, development, and deployment — start to finish |
+| **End-to-End Websites** | Design, development, and deployment, start to finish |
 | **SaaS Products** | Full products: dashboards, auth, data, billing, the works |
 | **Client Work** | Custom builds tailored to real business needs |
 
@@ -40,9 +42,9 @@ I'm a **UX Engineer** who designs and builds complete digital products — not j
 
 I believe in giving back. Here are free things I've built and shared:
 
-- **🎬 [Captionwave](https://captionwave.uqens.com/)** — A free AI caption generator for Reels, TikTok & Shorts. Word-by-word animated captions, private by design (your video never leaves your device), no sign-up.
+- **🎬 [Captionwave](https://captionwave.uqens.com/)** is a free AI caption generator for Reels, TikTok & Shorts. Word-by-word animated captions, private by design (your video never leaves your device), no sign-up.
 
-> More free tools and open-source assets are on the way — follow this profile to catch them. ⭐
+> More free tools and open-source assets are on the way. Follow this profile to catch them. ⭐
 
 ---
 
@@ -69,7 +71,9 @@ Have a project in mind, need a website or SaaS built, or just want to say hi? I'
 
 <div align="center">
 
-**📧 [theboydesignworld@gmail.com](mailto:theboydesignworld@gmail.com)** · **💼 [linkedin.com/in/abdulrahmanux](https://www.linkedin.com/in/abdulrahmanux/)**
+**📧 [abdulrehmanux@gmail.com](mailto:abdulrehmanux@gmail.com)**
+
+**💼 [LinkedIn](https://www.linkedin.com/in/abdulrahmanux/)** · **📸 [Instagram](https://www.instagram.com/abdulrehmanux/)** · **👍 [Facebook](https://www.facebook.com/zmg.jack)**
 
 *Building useful things, one product at a time.* ✨
 
